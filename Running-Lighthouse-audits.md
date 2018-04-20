@@ -1,10 +1,9 @@
-# Lighthouse Server
 This section outlines the components included in the Lighthouse integration with Tide, demonstrates how the integration processes Lighthouse audits of WordPress.org themes, and provides examples of the Tide API with Lighthouse audit results.
 
-## Status
+# Status
 Lighthouse auditing of WordPress themes has been integrated by running each theme from wp-themes.com through the Lighthouse CLI, stores the full report, and includes the summary results and a link to the full report in the Tide API. This currently functions locally, XWP is working to get this running on GCP.
 
-## Components
+# Components
 The following outlines the components added to Tide in order to integrate Lighthouse in overall Tide auditing of WordPress themes.
 1. Docker Container
    - Lighthouse CLI
@@ -18,7 +17,7 @@ The following outlines the components added to Tide in order to integrate Lighth
      - [github.com/wptide/pkg](https://github.com/wptide/pkg)
    - Running Tide cluster
 
-## Process
+# Process
 The following demonstrates how a WordPress theme is run through a Lighthouse audit and has its results stored and returned via the Tide API.
 1. `tide-cluster`
    - Starts all Tide services and listens...
@@ -56,15 +55,15 @@ The following demonstrates how a WordPress theme is run through a Lighthouse aud
 
    ![](images/payload-sent-to-tide-api-instance.png)
 
-## Lighthouse Results in Tide API
+# Lighthouse Results in Tide API
 The following are example responses from the Tide API showing a summary of a Lighthouse report and a detailed result of a Lighthouse report.
 
-### Checksum Endpoint (Summary Only)
+## Checksum Endpoint (Summary Only)
 https://tide.local/api/tide/v1/audit/ab38727534cbeeef043faf1e54a786e22e4e7c6a172a5ccccf23fe6b2f3d28bd?standards=lighthouse
 
 ![](images/checksum-endpoint-summary-only.png)
 
-### Checksum Endpoint (Details Included)
+## Checksum Endpoint (Details Included)
 https://tide.local/api/tide/v1/audit/ab38727534cbeeef043faf1e54a786e22e4e7c6a172a5ccccf23fe6b2f3d28bd?standards=lighthouse&details=all
 
 ![](images/checksum-endpoint-details-included.png)
