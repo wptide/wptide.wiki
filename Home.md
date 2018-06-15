@@ -12,7 +12,7 @@ Tide services are responsible for the following:
 * The Lighthouse Server reads messages from a queue and runs Google Lighthouse reports against the themes only, then sends the results back to the Tide API.
 
 ## Getting started
-For details on setting up Tide, please read through the instructions in our [README](https://github.com/xwp/go-tide/blob/develop/README.md).
+For details on setting up Tide, please read through the instructions in our [README](https://github.com/wptide/wptide/blob/develop/README.md).
 
 ## Questions or need help?
-Check out the [Contact Us](https://github.com/xwp/go-tide/blob/develop/README.md#contact-us) section in our README for different ways of getting in touch. Be sure to read the [CONTRIBUTING](https://github.com/xwp/go-tide/blob/develop/CONTRIBUTING.md) guidelines before reporting a new Tide issue or opening a pull request.
+Check out the [Contact Us](https://github.com/wptide/wptide/blob/develop/README.md#contact-us) section in our README for different ways of getting in touch. Be sure to read the [CONTRIBUTING](https://github.com/wptide/wptide/blob/develop/CONTRIBUTING.md) guidelines before reporting a new Tide issue or opening a pull request.
